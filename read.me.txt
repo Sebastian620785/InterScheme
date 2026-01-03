@@ -1,0 +1,16 @@
+# InterScheme – Visual Programming Application
+
+InterScheme is a graphical application that allows users to create and execute programs using visual logic blocks such as if, while, for, and assignments.
+
+## Features
+- Drag-and-drop visual blocks
+- Program execution with real-time output
+- Visual representation of control flow
+
+## Technologies
+- C / C++
+- Custom execution logic
+
+
+## Notes
+This project was developed as part of academic and personal work.

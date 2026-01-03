@@ -1,0 +1,15 @@
+6
+Begin 464 59
+''
+Read 467 173
+'a,b'
+If 491 348
+'a!=b'
+If 327 506
+'a>b'
+Expression 290 642
+'a=a-b'
+Expression 493 678
+'b=b-a'
+0
+0

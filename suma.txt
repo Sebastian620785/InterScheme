@@ -1,0 +1,30 @@
+9
+Begin 259 56
+''
+Read 270 159
+'n'
+Expression 450 181
+'contor=1'
+Expression 592 235
+'suma = 0'
+If 598 405
+'contor<=n'
+Expression 521 527
+'suma = suma+contor'
+Expression 516 652
+'contor = contor+1'
+End 744 642
+''
+Write 710 506
+'"Suma: ",suma'
+9
+0 1 0 0
+1 2 1 0
+2 3 1 0
+3 4 1 2
+4 5 0 0
+5 6 1 0
+6 4 1 2
+4 8 1 0
+8 7 1 0
+0

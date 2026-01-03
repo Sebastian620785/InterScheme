@@ -1,0 +1,45 @@
+14
+Begin 374 84
+''
+Expression 338 249
+'a=1'
+Write 0 0
+'a,b'
+If 386 561
+'i<10'
+Expression 269 680
+'c=a+b'
+Write 438 697
+'c'
+Expression 642 695
+'a=b,b=c'
+Expression 822 696
+'i=i+1'
+End 586 604
+''
+Expression 501 245
+'b=1'
+Expression 728 271
+'i=3'
+Expression 0 0
+''
+Write 336 386
+'a'
+Write 490 377
+'b'
+12
+0 1 0 0
+3 4 0 0
+4 5 1 0
+5 6 1 0
+6 7 1 0
+7 3 1 2
+3 8 1 0
+1 9 1 0
+9 10 1 0
+10 12 1 0
+12 13 1 0
+13 3 1 2
+2
+2
+11

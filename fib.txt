@@ -1,0 +1,42 @@
+13
+Begin 181 37
+''
+Read 199 125
+'n'
+Expression 369 145
+'contor = 1'
+Expression 505 182
+'a=0'
+Expression 625 228
+'b=1'
+Expression 789 309
+'c=a+b'
+If 294 332
+'contor<n'
+Expression 239 434
+'c=a+b'
+Expression 271 548
+'a=b'
+Expression 291 653
+'b=c'
+Expression 186 719
+'contor = contor+1'
+Write 425 442
+'c'
+End 482 544
+''
+13
+0 1 0 0
+1 2 1 0
+2 3 1 0
+3 4 1 0
+4 5 1 0
+5 6 1 2
+6 7 0 0
+7 8 1 0
+8 9 1 0
+9 10 1 0
+10 6 1 2
+6 11 1 0
+11 12 1 0
+0

@@ -1,0 +1,46 @@
+14
+Begin 192 31
+''
+Expression 0 0
+'i=0'
+If 0 0
+'i>15'
+Write 0 0
+'"da"'
+End 582 223
+''
+Expression 0 0
+'i=i+1'
+Read 217 136
+'m,n'
+Expression 259 258
+'i=1'
+If 492 117
+'i<=m'
+Expression 446 228
+'j=1'
+If 453 380
+'j<=n'
+Read 391 467
+'x'
+Expression 400 610
+'j=j+1'
+Expression 571 503
+'i=i+1'
+11
+0 6 0 0
+6 7 1 0
+7 8 1 2
+8 9 0 0
+9 10 1 2
+10 11 0 0
+11 12 1 0
+12 10 1 2
+10 13 1 0
+13 8 1 2
+8 4 1 0
+4
+1
+2
+3
+5
